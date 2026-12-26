@@ -1,0 +1,17 @@
+shard,pairs,max_tokens,batch_pairs
+train_0,1512,512,20
+train_1,1595,512,20
+train_2,1596,512,20
+train_3_5,4786,512,20
+train_6,1594,768,12
+train_7_10_part_0,5420,512,20
+train_7_10_part_1,952,512,20
+train_11_14_part_0,3660,768,10
+train_11_14_part_1,2711,768,10
+train_15_17_part_0,4000,768,10
+train_15_17_part_1,781,768,10
+train_18_21_part_0,4000,768,10
+train_18_21_part_1,2339,768,10
+train_18_21_part_1,34,768,10
+train_22_25_part_0,4000,768,10
+train_22_25_part_1,2365,768,10

@@ -1,0 +1,79 @@
+{
+  "scores/news-falcon.csv": {
+    "original": "Gemma-3-12B-News_num_tokens.csv",
+    "sha256": "a666775c294fa35e9c910f562250dd5ca042be9e946182bec70571686f31b825",
+    "archive": "news",
+    "file": "test.parquet",
+    "normalized_ids": 4
+  },
+  "scores/news-qwen.csv": {
+    "original": "test_full_cleaned.json-gemma-3-12b-it_score_google-gemma-3-12b-it-generated_text.csv",
+    "sha256": "88db798de1e96ad5241b671788a3fef7980e618bb8d751183515365b8b01b053",
+    "archive": "news",
+    "file": "test.parquet",
+    "normalized_ids": 0
+  },
+  "scores/news-pho.csv": {
+    "original": "test_news_bino_score_full.csv",
+    "sha256": "be5c94289963cdd69daf7abec471a9e41d5b5504da98b7cad77c3121c7d1e127",
+    "archive": "news",
+    "file": "test.parquet",
+    "normalized_ids": 4
+  },
+  "scores/gemma-falcon.csv": {
+    "original": "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_num_tokens.csv",
+    "sha256": "08fc6ace8bc6d971a5322c8b75fb70360644224915fb4f6e0bca4fd9a9a4eb81",
+    "archive": "literature",
+    "file": "Gemma-3-12B-VuTrongPhung.parquet",
+    "normalized_ids": 0
+  },
+  "scores/gemma-qwen.csv": {
+    "original": "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_score_google-gemma-3-12b-it-hf_generated_text_wo_prompt.csv",
+    "sha256": "b5e6bd3ac37f5599cd053b5a9202046e0f696757e5693dd07dbed8907f50150c",
+    "archive": "literature",
+    "file": "Gemma-3-12B-VuTrongPhung.parquet",
+    "normalized_ids": 0
+  },
+  "scores/gemma-pho.csv": {
+    "original": "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it.csv",
+    "sha256": "3fd171893d1641c00418823000e34efbb65491db00fee9cd43906d007a6d3689",
+    "archive": "literature",
+    "file": "Gemma-3-12B-VuTrongPhung.parquet",
+    "normalized_ids": 0
+  },
+  "scores/sailor-falcon.csv": {
+    "original": "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_num_tokens.csv",
+    "sha256": "14b887b8e6a7bd4761749a5ecd75779ae7fe81cd5a81cdebf94dbf563242f1a7",
+    "archive": "literature",
+    "file": "Sailor2-8B-VuTrongPhung.parquet",
+    "normalized_ids": 0
+  },
+  "scores/sailor-qwen.csv": {
+    "original": "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_score_sail-Sailor2-8B-Chat-hf_generated_text_wo_prompt.csv",
+    "sha256": "fa61142a473c0d682c01620364ca933dbad5254cf0a9759d4658543f8ed09c56",
+    "archive": "literature",
+    "file": "Sailor2-8B-VuTrongPhung.parquet",
+    "normalized_ids": 0
+  },
+  "scores/sailor-pho.csv": {
+    "original": "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat.csv",
+    "sha256": "275074adee2186e1e7e524eee45155997e9dc82afe918944f77463d9b10df0f2",
+    "archive": "literature",
+    "file": "Sailor2-8B-VuTrongPhung.parquet",
+    "normalized_ids": 0
+  },
+  "scores/calibration-pho.csv": {
+    "original": "train_bino_score_full.csv",
+    "sha256": "9f762d88fc31be5c891ba7b567a21a49cd1acf6680c13f6f1d23dac8e72abe8d",
+    "archive": "news",
+    "file": "train.parquet",
+    "normalized_ids": 0
+  },
+  "scores/validation-pho.csv": {
+    "original": "vald_news_bino_score_full.csv",
+    "sha256": "d22e241caee1dd9554224fc821c2fdd7ea44254e0ea3f3acd3ab3d1e98e4c94f",
+    "archive": "news",
+    "file": "validation.parquet",
+    "normalized_ids": 0
+  }
+}

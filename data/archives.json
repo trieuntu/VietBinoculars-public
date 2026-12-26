@@ -1,0 +1,89 @@
+{
+  "news": {
+    "repo": "trieunh/vietnamese.human.ai.news.sets",
+    "revision": "5e917316eda7c60ec0a7b35a8287a07bc4ea4509",
+    "files": {
+      "test.parquet": "d7b1f33f3719cdf01ef5b12c547a6f2e2ff4a777a49480a20fbc946867756281",
+      "train.parquet": "80f623fdbc0aad83b2f9659fa78a628ca2150c4803b2cd28bd41cffc8e0b3e69",
+      "validation.parquet": "b96c2c4b38a29e3fd737e6d9d4527c92643e0460cd7c123b3dfb6dcb1579e24c"
+    }
+  },
+  "corpus": {
+    "repo": "trieunh/Vietnamese_literature_VuTrongPhung",
+    "revision": "c7f5df1844f19072ab49e7b1593ae8f11a62e29a",
+    "files": {
+      "collections_chunked.parquet": "4d183308a016d1d072ac0d144dcbd050f15c99653d6fa9ab5c4cf9577d122822"
+    }
+  },
+  "literature": {
+    "repo": "trieunh/Vietnamese.Ai.Human.Literary.works.VuTrongPhung",
+    "revision": "4e0f2c47685391968d8fc0668516bc61eb960082",
+    "files": {
+      "Gemma-3-12B-VuTrongPhung.parquet": "4b3f6d403298bf71f666130c873051cd1902e31fe4ebe63c3028ade50c0a793f",
+      "Sailor2-8B-VuTrongPhung.parquet": "fcfa234aa65bf820205081f481a46d946b9f2d207739044613572982d0388de6"
+    }
+  },
+  "sampling": {
+    "repo": "trieunh/SampledGenerations-VTP",
+    "revision": "c93a815b7cde2e8fc8a1f75d1990788d89850125",
+    "files": {
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_0.7_top-p_0.65.jsonl": "35ac8bc958b5e95ed91cc42ca15f95db650d95ec6bfe0dfa5f68f5ad29eb59dd",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_0.7_top-p_0.8.jsonl": "4f57b307773a3a8078ef8c3ee7c82dbd7f18bb653c94d538567400bb2fb4ba91",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_0.7_top-p_0.95.jsonl": "c2a6d5ef0c250917330af56676809af07916875e60fa85d970961b23f232ab6f",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_0.7_top-p_1.0.jsonl": "a53e0456c9f841ebde5c667ef8a2ac9cacea49c40012eda2f0f3a881887494f1",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.0_top-p_0.65.jsonl": "4627ffb528853b836697148aa75ab0be55db2c7f2020ac733d1e3816936600c9",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.0_top-p_0.8.jsonl": "be4b66aeee3935923940de1a35095d7481ee264579a50156094bbbee765f89a3",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.0_top-p_0.95.jsonl": "dd9e57125b703a01cbc0dd2ebcf963cf8dd67e6508882aeb533af1610e0627f4",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.0_top-p_1.0.jsonl": "764233b276e3e7431661c05abeb788f1f5b3633e8218c6e8dca7cded00f68721",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.2_top-p_0.65.jsonl": "dcca88602129a5830ebf28e729321d999538a9b9b6c2c90f1eddacb616bb6d68",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.2_top-p_0.8.jsonl": "712969a42e033c94c4f7913559d7b04a3c7aa30b8105255ab06b8f3d00622d40",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.2_top-p_0.95.jsonl": "e7080657a688697166440289365214e042884d3bb8a2e5c96b7b4594ff3ffa3b",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.2_top-p_1.0.jsonl": "f8be5a215a048a597862b7e33f121c0e2ecb1af98e7c09f1c10dfd695ebde259",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.5_top-p_0.65.jsonl": "59c6fcb1649ac9091ed65b94430a9aaf1608519b1a25a2c6da30d2d3dd23dbc9",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.5_top-p_0.8.jsonl": "4478a35fdf98a94d7dd20040174db23052c2c236775455a5f15bc4aa6e13d93b",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.5_top-p_0.95.jsonl": "b942fac4231e9220aacc6c6298f69315ec44b1a01893d3844d85b9f22711bd44",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-14B-Chat_t_1.5_top-p_1.0.jsonl": "355fc1ebed0caf8db32587f17998b3e395a393195844f01796ab1d0bd69742c8",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_0.7_top-p_0.65.jsonl": "64893124b1121a20ec4ad9724ddc8b66d0278cdf25929f1062e5c62480218742",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_0.7_top-p_0.8.jsonl": "c7aef219ed1baca0965d879ee27363761acb7884b442a2342be29e799935d20a",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_0.7_top-p_0.95.jsonl": "a887a4b5bf734540255437d29a4f7de7732747a5498a90afbae072a9d8d37315",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_0.7_top-p_1.0.jsonl": "7418f9c5ed48bd694caf7c8a633f88a6d4bdca7e66f2b948782f1aae81b298a7",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.0_top-p_0.65.jsonl": "2216d8a64ef8804d9aef722007396e19685cffab29a981205b0d826901a2c4b1",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.0_top-p_0.8.jsonl": "e8243eb099ed9f98bc57b48e15ffddd03c045975823e2fd9611a1230750309f5",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.0_top-p_0.95.jsonl": "ed6153b39e9425fb1e8723908fdce93aa2cc5d5993a59d32624d74e7d11846b2",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.0_top-p_1.0.jsonl": "97995075284e887f6570d2248c28fc43a3c2605f8f189c6728cf795d3ea5de96",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.2_top-p_0.65.jsonl": "f6653b2f3b44dfc0dc9d5957012b5841f341c2ce9ea3ff7b7c21dc94224650b4",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.2_top-p_0.8.jsonl": "6833b3a6819b9f3d9311d45b4d8afc275c0a7958bb96287da0a5226587f19a1b",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.2_top-p_0.95.jsonl": "f20f3c307af0a3597b8ecba0932295dec6acb202db3221dd92fbee72fd24fc01",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.2_top-p_1.0.jsonl": "898c064064ed8c210da0a8786e16b88daf048259d94519b296d4a33c452fa1cb",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.5_top-p_0.65.jsonl": "092fa733ac16b9dd6f0d35219d147ead4681602547ce72d3d6c64f670ebb4781",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.5_top-p_0.8.jsonl": "2d35ccd03e9ef9b7d726dd40bb35794c60c69f3e193e7f4e5bcf824ca6a4dd0c",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.5_top-p_0.95.jsonl": "2856bfddf1a4d527b5b027b8570be7d1ec8e17da891f082271bf779fda0e3334",
+      "Vietnamese_literature_VuTrongPhung-Sailor2-8B-Chat_t_1.5_top-p_1.0.jsonl": "6b0625b7e56859bee7c4de3abcb721ed2da88fdc27f89a5e283d2e13dbb4c958",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_0.7_top-p_0.65.jsonl": "f5b1c1cdf5958581f38ddfa108b059a8f3f12417ea5201031f14403fd3e3e312",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_0.7_top-p_0.8.jsonl": "7609eb354ad07f83dfa6c39d60aa474adb0d94fe32a8a66b410e25af0ac517b3",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_0.7_top-p_0.95.jsonl": "051ec7138efd793d1fd47f00afbbb4417d1929784b02b8c8ae3b05d901847b5f",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_0.7_top-p_1.0.jsonl": "7a7114d91a823bd437066683b962cff6aa6e3c04309178c913641aed35c3eea5",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.0_top-p_0.65.jsonl": "55e92d7fc76bc6e6b9a4161a26c6dfa6a3169d3b2746d370be65599243539995",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.0_top-p_0.8.jsonl": "ff0fba50f59494308a017f686666844ac3b92cb69bc3bdfaf615bbcf1e7c8b11",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.0_top-p_0.95.jsonl": "9c421bbccc249e503309b9a0db78d18dc87c1138c13a1119863a8aaf4662379c",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.0_top-p_1.0.jsonl": "a0d1e6380e1c6f14b1198a4332674316a495492ea57228779072aea81bd8c900",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.2_top-p_0.65.jsonl": "043c8b32a8dcf05c92300d9a60d1a89734bcbac35ce713f6999d2717d68303b0",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.2_top-p_0.8.jsonl": "ec57f4be31a59e8e439bd63cc4837fbdd37382f5529e8400334812ebb00d20b2",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.2_top-p_0.95.jsonl": "57d740e6f2ec491bc58247d7b89d1dad399a6a37fea3f505e33375aef102f361",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.2_top-p_1.0.jsonl": "636660ae62af71c0b927aa2520364251315aac4abf230d16add3f33fac0209a0",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.5_top-p_0.65.jsonl": "fdcc79c0eb03d5f552fba63d6b6bd154d3908e03083255387340f354700fb215",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.5_top-p_0.8.jsonl": "59e38082348e235af9a430cfec2407c0f0b8ec556c59a535d5a658954d1f8195",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.5_top-p_0.95.jsonl": "6c7f96e692b62e7e69e10cf4b9bc804c20186328c9082208bb0abb8e9174c05c",
+      "Vietnamese_literature_VuTrongPhung-gemma-3-12b-it_t_1.5_top-p_1.0.jsonl": "26fede7997fd6dcfd34ba5593e1a186b0a507ba1c26defff4dee0f933bfc3129"
+    }
+  },
+  "rewriting": {
+    "repo": "trieunh/Text-Rewriting",
+    "revision": "a1cc74d2ab89f2656f19fa19cf3b71e50ffca7a9",
+    "files": {
+      "augmented_stage1_2_3_random_prompt_Sailor2-14B-Chat.jsonl": "c432031ec36a850951abd41170df0375133e42d413cf9f7bf382c525d3b118f9",
+      "augmented_stage1_2_3_random_prompt_Sailor2-8B-Chat.jsonl": "612b9beff3cf1350ea5c36d792f67e219c4c1aed2924695a1401ea441c041890",
+      "augmented_stage1_2_3_random_prompt_gemma-3-12b-it.jsonl": "cd91dfffdc19a3cf0d24e590ed2b3f675e8e15d658f57df52e228d8fafcf0029"
+    }
+  }
+}

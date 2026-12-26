@@ -1,0 +1,10 @@
+method,news,gemma,sailor
+Likelihood,,0.974,0.996
+Rank,,0.755,0.637
+LogRank,,0.987,0.997
+Entropy,,0.021,0.001
+DetectGPT Phi-3,0.502,0.5,0.5
+DetectGPT Qwen2.5,0.555,0.482,0.567
+DetectGPT Sailor,0.54,0.479,0.557
+RoBERTa Base,,0.444,0.391
+RoBERTa Large,,0.452,0.359

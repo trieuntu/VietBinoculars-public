@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite the VietBinoculars paper and the version of the software used in your study."
+type: software
+title: "VietBinoculars: A Zero-Shot Approach for Detecting Vietnamese LLM-Generated Text"
+authors:
+  - family-names: Nguyen
+    given-names: Trieu Hai
+  - family-names: Akilesh
+    given-names: Sivaswamy
+repository-code: "https://github.com/trieuntu/VietBinoculars-public"
+version: "1.0.0"
+license: MIT

@@ -1,0 +1,55 @@
+template,strategy,vietnamese,english
+P1,Paraphrasing,"Hãy viết lại đoạn văn sau với văn phong tự nhiên hơn, giữ nguyên ý nghĩa:
+
+{}","Rewrite the following passage in a more natural style while preserving its meaning:
+
+{}"
+P2,Paraphrasing,"Diễn đạt lại nội dung dưới đây bằng cách khác nhưng không thay đổi ý nghĩa:
+
+{}","Express the content below differently without changing its meaning:
+
+{}"
+P3,Paraphrasing,"Viết lại đoạn văn sau theo cách dễ hiểu và tự nhiên hơn:
+
+{}","Rewrite the following passage in a clearer and more natural way:
+{}"
+P4,Paraphrasing,"Hãy paraphrase đoạn văn sau:
+
+{}","Paraphrase the following passage:
+{}"
+P5,Paraphrasing,"Rewrite đoạn sau với cách diễn đạt khác nhưng vẫn giữ nguyên ý nghĩa:
+
+{}","Rewrite the following passage using different wording while preserving its meaning:
+
+{}"
+P6,Paraphrasing,"Paraphrase đoạn văn sau sao cho tự nhiên hơn:
+
+{}","Paraphrase the following passage to make it sound more natural:
+{}"
+H1,Human-style rewriting,"Hãy viết lại đoạn văn sau sao cho giống văn bản do con người viết:
+- Có thể thêm cảm xúc nhẹ
+- Có thể thay đổi cấu trúc câu
+- Tránh quá trôi chảy như AI
+
+Đoạn văn:
+{}","Rewrite the following passage so that it resembles text written by a human:
+- You may add subtle emotion
+- You may change the sentence structure
+- Avoid excessive fluency like that of AI
+
+Passage:
+{}"
+H2,Human-style rewriting,"Viết lại đoạn sau theo phong cách tự nhiên như người viết thật:
+- Không cần quá hoàn hảo
+- Có thể thay đổi cách diễn đạt
+
+{}","Rewrite the following passage in a natural style, as if written by a real person:
+- It does not need to be perfect
+- You may change the wording
+
+{}"
+H3,Human-style rewriting,"Chỉnh sửa đoạn văn sau để giống văn phong con người hơn, tránh quá máy móc:
+
+{}","Edit the following passage to make its style more human-like and less mechanical:
+
+{}"
