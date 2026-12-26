@@ -10,3 +10,14 @@ authors:
 repository-code: "https://github.com/trieuntu/VietBinoculars-public"
 version: "1.0.0"
 license: MIT
+preferred-citation:
+  type: generic
+  title: "VietBinoculars: A Zero-Shot Approach for Detecting Vietnamese LLM-Generated Text"
+  authors:
+    - family-names: Nguyen
+      given-names: Trieu Hai
+    - family-names: Akilesh
+      given-names: Sivaswamy
+  year: 2026
+  doi: "10.48550/arXiv.2509.26189"
+  url: "https://arxiv.org/abs/2509.26189"

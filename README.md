@@ -4,6 +4,8 @@
 
 Trieu Hai Nguyen and Sivaswamy Akilesh
 
+[Paper on arXiv](https://arxiv.org/abs/2509.26189) · [BibTeX](#citation)
+
 VietBinoculars scores Vietnamese passages with a PhoGPT observer and a PhoGPT-Chat performer. This repository includes the evaluation code, archived detector scores, the Vietnamese Capybara benchmark and a downloader for the public text archives. The detector follows [Binoculars](https://arxiv.org/abs/2401.12070).
 
 ## Reproduce the results
@@ -106,8 +108,24 @@ The three runs share `outputs/scores/`. Individual tasks are `main`, `robustness
 - Figure 5 uses per-passage scores for both primary detectors and six additional news baselines. The entropy baseline has 7,221 observations per class. Other news baselines have 7,222 per class. Auxiliary baseline columns preserve their own class order. The other 21 cells come from [reported AUROCs](data/reported/figure5.csv). The `source` column of `figure5_auc.csv` distinguishes the two sources.
 - The timing protocol processes the first 200 human literary passages in batches of 10 and discards two warmup batches. The 180 observations share 18 batch times. Each passage receives its batch duration divided by the batch size. Token throughput averages the individual token rates. Fresh timings depend on the hardware.
 
-## Citation and license
+## Citation
 
-See [CITATION.cff](CITATION.cff) for the authors and software version. Cite the release tag and the dataset DOIs used in your analysis.
+If you use VietBinoculars in your research, please cite the [paper](https://arxiv.org/abs/2509.26189).
+
+```bibtex
+@misc{nguyen2026vietbinocularszeroshotapproachdetecting,
+  title={VietBinoculars: A Zero-Shot Approach for Detecting Vietnamese LLM-Generated Text},
+  author={Trieu Hai Nguyen and Sivaswamy Akilesh},
+  year={2026},
+  eprint={2509.26189},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL},
+  url={https://arxiv.org/abs/2509.26189},
+}
+```
+
+For reproducibility, also report the software release tag and dataset DOIs used in your analysis.
+
+## License
 
 The [MIT license](LICENSE) applies to the source code and tests. Data, model weights and third-party resources remain subject to their respective terms. This repository contains no model weights.
